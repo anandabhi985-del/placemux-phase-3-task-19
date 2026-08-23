@@ -1,0 +1,12 @@
+tenant_id,metric,tenant_value,peer_benchmark,recommended_action
+T00,shortlist_to_hire,0.13,0.17,"Review interviewer feedback rubric - low conversion here usually means a shortlist quality issue, not a volume issue"
+T00,median_tth_days,15.0,14.5,"Audit interview scheduling turnaround - this is usually a process bottleneck, not a sourcing one"
+T01,applied_to_screened,0.68,0.74,"Screening rate is close to peers on every config knob - gap is likely candidate-pool quality, not config"
+T01,median_tth_days,15.0,14.5,"Audit interview scheduling turnaround - this is usually a process bottleneck, not a sourcing one"
+T02,applied_to_screened,0.7,0.74,"Screening rate is close to peers on every config knob - gap is likely candidate-pool quality, not config"
+T02,shortlist_to_hire,0.15,0.17,"Review interviewer feedback rubric - low conversion here usually means a shortlist quality issue, not a volume issue"
+T04,applied_to_screened,0.12,0.62,Lower auto_reject_score_threshold from 0.82 toward the platform median (0.41)
+T05,shortlist_to_hire,0.17,0.31,"Review interviewer feedback rubric - low conversion here usually means a shortlist quality issue, not a volume issue"
+T05,median_tth_days,15.0,14.5,"Audit interview scheduling turnaround - this is usually a process bottleneck, not a sourcing one"
+T07,shortlist_to_hire,0.08,0.17,"Review interviewer feedback rubric - low conversion here usually means a shortlist quality issue, not a volume issue"
+T09,applied_to_screened,0.64,0.67,Lower auto_reject_score_threshold from 0.46 toward the platform median (0.41)

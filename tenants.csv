@@ -1,0 +1,11 @@
+tenant_id,tenant_name,industry,plan_cost_monthly_usd,auto_reject_score_threshold,require_cover_letter,n_custom_screening_questions
+T00,Enterprise-A,Tech,2000,0.31,False,3
+T01,Enterprise-B,Tech,5000,0.41,False,3
+T02,Enterprise-C,Tech,2000,0.41,False,1
+T03,Enterprise-D,Tech,2000,0.32,False,3
+T04,Enterprise-E,Retail,3500,0.82,True,6
+T05,Enterprise-F,Retail,2000,0.4,False,3
+T06,Enterprise-G,Retail,3500,0.3,True,4
+T07,Enterprise-H,Healthcare,5000,0.41,False,0
+T08,Enterprise-I,Healthcare,5000,0.37,True,1
+T09,Enterprise-J,Healthcare,3500,0.46,False,3
